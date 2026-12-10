@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Gay-World-News mit RAWR Update</title>
+    <description>Wöchentliche Gay-World-News mit Alex und Jonas, lebhaft und schnell, mit festem RAWR Update.</description>
+    <link>https://rawr.dating/</link>
+    <language>de-DE</language>
+    <managingEditor>magazin@rawr.dating (RAWR Magazin)</managingEditor>
+    <copyright>© 2026 RAWR Magazin</copyright>
+    <itunes:author>RAWR Magazin</itunes:author>
+    <itunes:summary>Wöchentliche Gay-World-News mit Alex und Jonas, lebhaft und schnell, mit festem RAWR Update.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>RAWR Magazin</itunes:name>
+      <itunes:email>magazin@rawr.dating</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://bmih-company.github.io/rawr-podcast/cover.png" />
+    <itunes:category text="News" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <atom:link href="https://bmih-company.github.io/rawr-podcast/feed-de.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gay-World-News der Woche mit RAWR Update</title>
+      <description>Alex und Jonas mit den Gay-World-News der Woche, lebhaft und schnell: London, Japan, RAWR-Update, Spanien und Deutschland, Kultur und Kurz gemeldet.</description>
+      <pubDate>Thu, 10 Dec 2026 04:30:10 GMT</pubDate>
+      <guid isPermaLink="false">96c409cf-44c4-46f1-bb8d-36119387c01c</guid>
+      <enclosure url="https://bmih-company.github.io/rawr-podcast/gay-world-news-der-woche-mit-rawr-update-2026-12-10.mp3" length="6862974" type="audio/mpeg" />
+      <itunes:duration>0:07:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>RAWR Magazin</itunes:author>
+    </item>
+  </channel>
+</rss>
