@@ -19,13 +19,14 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://bmih-company.github.io/rawr-podcast/feed-es.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Gay World News de la Semana con RAWR Update</title>
-      <description>Alex y Jonas con las Gay World News de la semana en español, animado y rápido: Londres, Japón, actualización de RAWR, España y Alemania, cultura y en breve.</description>
+      <title>Londres anula la prohibición – Trinidad y Tobago despenaliza la homosexualidad | Gay World News Episodio 1</title>
+      <description>Londres anula la prohibición: el Privy Council despenaliza el sexo consentido entre hombres en Trinidad y Tobago – el activista Jason Jones gana tras casi una década. Además: Japón reconoce por primera vez un matrimonio entre dos mujeres, España tras las elecciones – PP y Vox contra la ley trans, Alemania elige a su primer presidente regional de AfD, y cultura: La Bola Negra, siete nominaciones a los Globos de Oro. Y la actualización de RAWR: la nueva app de RAWR está en la App Store desde el 1 de diciembre, lanzamiento en Barcelona en marcha. Alex y Jonas – animados, rápidos, sin relleno. Gay World News con RAWR Update, nuevo cada semana. Más: rawr.dating – Instagram: @rawr_dating</description>
       <pubDate>Thu, 10 Dec 2026 04:53:16 GMT</pubDate>
       <guid isPermaLink="false">3b1336f0-c07a-42a6-b6c6-d8bf976c7be3</guid>
       <enclosure url="https://bmih-company.github.io/rawr-podcast/gay-world-news-de-la-semana-con-rawr-update-2026-12-10.mp3" length="6801150" type="audio/mpeg" />
       <itunes:duration>0:07:03</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1</itunes:episode>
       <itunes:author>RAWR Magazin</itunes:author>
       <itunes:image href="https://bmih-company.github.io/rawr-podcast/gay-world-news-es-episodio1-v4.png" />
     </item>

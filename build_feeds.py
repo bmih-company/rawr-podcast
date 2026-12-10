@@ -43,12 +43,14 @@ EPISODES = {
         "link": "https://rawr.dating/",
         "episodes": [
             {
-                "title": "Gay-World-News der Woche mit RAWR Update",
-                "description": "Alex und Jonas mit den Gay-World-News der Woche, lebhaft und schnell: London, Japan, RAWR-Update, Spanien und Deutschland, Kultur und Kurz gemeldet.",
+                "title": "London kippt das Verbot – Trinidad & Tobago entkriminalisiert Homosexualität | Gay-World-News Folge 1",
+                "description": "London kippt das Verbot: Der Privy Council entkriminalisiert einvernehmlichen Sex zwischen Männern in Trinidad und Tobago – Aktivist Jason Jones gewinnt nach fast zehn Jahren. Dazu: Japan erkennt erstmals eine im Ausland geschlossene Ehe zwischen zwei Frauen an, Spanien nach der Wahl – PP und Vox gegen das Trans-Gesetz, Deutschland: erster AfD-Ministerpräsident in Sachsen-Anhalt, und Kultur: La Bola Negra mit sieben Golden-Globe-Nominierungen. Plus RAWR Update: die neue RAWR-App ist seit 1. Dezember im App Store, der Barcelona-Start läuft. Alex und Jonas – lebhaft, schnell, ohne Blabla. Gay-World-News mit RAWR Update, jede Woche neu. Mehr: rawr.dating – Instagram: @rawr_dating",
                 "pub_date": "Thu, 10 Dec 2026 04:30:10 GMT",
                 "duration_secs": 427,
                 "bytes": 6862974,
+                "number": 1,
                 "audio_file": "gay-world-news-der-woche-mit-rawr-update-2026-12-10.mp3",
+                "cover_file": "gay-world-news-de-folge1-v4.png",
                 "guid": "96c409cf-44c4-46f1-bb8d-36119387c01c",
             },
         ],
@@ -61,12 +63,14 @@ EPISODES = {
         "link": "https://rawr.dating/",
         "episodes": [
             {
-                "title": "Gay World News of the Week with RAWR Update",
-                "description": "Alex and Jonas with the Gay World News of the week in English, lively and fast: London, Japan, RAWR update, Spain and Germany, culture and in brief.",
+                "title": "London Overturns the Ban – Trinidad & Tobago Decriminalises Homosexuality | Gay World News Episode 1",
+                "description": "London overturns the ban: the Privy Council decriminalises consensual sex between men in Trinidad and Tobago – activist Jason Jones wins after almost a decade. Plus: Japan recognises a same-sex marriage for the first time, Spain after the election – PP and Vox target the trans law, Germany elects its first AfD state premier, and culture: La Bola Negra scores seven Golden Globe nominations. Plus the RAWR update: the new RAWR app is live in the App Store since 1 December, Barcelona launch under way. Alex and Jonas – lively, fast, no filler. Gay World News with RAWR Update, new every week. More: rawr.dating – Instagram: @rawr_dating",
                 "pub_date": "Thu, 10 Dec 2026 04:39:45 GMT",
                 "duration_secs": 414,
                 "bytes": 6646014,
+                "number": 1,
                 "audio_file": "gay-world-news-of-the-week-with-rawr-update-2026-12-10.mp3",
+                "cover_file": "gay-world-news-en-episode1-v4.png",
                 "guid": "84660e6d-96c8-4a7c-9edb-508ad21291b7",
             },
         ],
@@ -79,12 +83,14 @@ EPISODES = {
         "link": "https://rawr.dating/",
         "episodes": [
             {
-                "title": "Gay World News de la Semana con RAWR Update",
-                "description": "Alex y Jonas con las Gay World News de la semana en español, animado y rápido: Londres, Japón, actualización de RAWR, España y Alemania, cultura y en breve.",
+                "title": "Londres anula la prohibición – Trinidad y Tobago despenaliza la homosexualidad | Gay World News Episodio 1",
+                "description": "Londres anula la prohibición: el Privy Council despenaliza el sexo consentido entre hombres en Trinidad y Tobago – el activista Jason Jones gana tras casi una década. Además: Japón reconoce por primera vez un matrimonio entre dos mujeres, España tras las elecciones – PP y Vox contra la ley trans, Alemania elige a su primer presidente regional de AfD, y cultura: La Bola Negra, siete nominaciones a los Globos de Oro. Y la actualización de RAWR: la nueva app de RAWR está en la App Store desde el 1 de diciembre, lanzamiento en Barcelona en marcha. Alex y Jonas – animados, rápidos, sin relleno. Gay World News con RAWR Update, nuevo cada semana. Más: rawr.dating – Instagram: @rawr_dating",
                 "pub_date": "Thu, 10 Dec 2026 04:53:16 GMT",
                 "duration_secs": 423,
                 "bytes": 6801150,
+                "number": 1,
                 "audio_file": "gay-world-news-de-la-semana-con-rawr-update-2026-12-10.mp3",
+                "cover_file": "gay-world-news-es-episodio1-v4.png",
                 "guid": "3b1336f0-c07a-42a6-b6c6-d8bf976c7be3",
             },
         ],
@@ -108,7 +114,9 @@ def build(lang: str, cfg: dict) -> str:
       <enclosure url="{BASE_URL}/{ep["audio_file"]}" length="{ep["bytes"]}" type="audio/mpeg" />
       <itunes:duration>{fmt_duration(ep["duration_secs"])}</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>{ep["number"]}</itunes:episode>
       <itunes:author>{esc(AUTHOR)}</itunes:author>
+      <itunes:image href="{BASE_URL}/{ep["cover_file"]}" />
     </item>""")
     items_xml = "\n".join(items)
     return f"""<?xml version="1.0" encoding="UTF-8"?>
