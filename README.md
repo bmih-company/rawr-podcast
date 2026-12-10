@@ -21,14 +21,6 @@ Stand: 10.12.2026, Pages aktiviert (main / root), Build wird angestoßen.
   EPISODES ergänzen, Skript laufen lassen, XML + neue MP3 pushen.
 - `.nojekyll` – Pages soll die Dateien unverändert ausliefern.
 
-## Einrichten (einmalig)
-
-1. GitHub in Muse verbinden.
-2. Repo `bmih-company/rawr-podcast` für die Muse GitHub App freigeben.
-3. Alle Dateien aus diesem Ordner in den `main`-Branch pushen.
-4. GitHub: Settings → Pages → Deploy from a branch → `main` / `/ (root)`.
-5. Die drei Feed-URLs oben öffentlich prüfen (müssen ohne Login laden,
-   XML wohlgeformt, MP3-Enclosures erreichbar).
 6. Feeds bei Spotify for Creators einreichen:
    https://creators.spotify.com/dash/submit – je eine Show pro Sprache.
    Bestätigung geht an magazin@rawr.dating.
