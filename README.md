@@ -1,7 +1,7 @@
 # Gay World News – GitHub Pages
 
 Repo: `bmih-company/rawr-podcast` (https://github.com/bmih-company/rawr-podcast)
-Stand: 10.12.2026, Repo leer (geprüft), noch kein GitHub-Connect, noch keine Pages.
+Stand: 10.12.2026, Pages aktiviert (main / root), Build wird angestoßen.
 
 ## Ziel-URLs nach dem Push + Pages aktivieren
 
