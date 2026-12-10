@@ -1,0 +1,43 @@
+name: Render episode covers
+
+# Builds the 3000x3000 episode covers from covers/episodes.json and commits
+# the PNGs to main, so no browser upload is needed for covers. Triggered by
+# any change under covers/ (new episode data, render script) or manually.
+# The render commit itself is skipped ([skip ci] + last-run.txt is excluded
+# from the trigger paths) so it cannot loop.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'covers/**'
+      - '!covers/last-run.txt'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Pillow
+        run: pip install pillow
+      - name: Download fonts
+        run: |
+          mkdir -p covers/fonts
+          curl -sL -o covers/fonts/ArchivoBlack.ttf "https://github.com/google/fonts/raw/main/ofl/archivoblack/ArchivoBlack-Regular.ttf"
+          curl -sL -o covers/fonts/JetBrainsMono-Variable.ttf "https://github.com/google/fonts/raw/main/ofl/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf"
+      - name: Render covers
+        run: python3 covers/render_covers.py --episodes covers/episodes.json --fonts covers/fonts --out .
+      - name: Commit PNGs
+        run: |
+          echo "last run: $(date -u +%Y-%m-%dT%H:%M:%SZ) run $GITHUB_RUN_ID" > covers/last-run.txt
+          git config user.name "RAWR Magazin"
+          git config user.email "magazin@rawr.dating"
+          git add gay-world-news-*.png covers/last-run.txt
+          git diff --cached --quiet || git commit -m "Render episode covers [skip ci]"
+          git push
