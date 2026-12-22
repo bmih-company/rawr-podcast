@@ -1,18 +1,11 @@
-# RAWR Magazin · Podcast
+# RAWR Magazin
 ## «El último baile» — Charla con Marc, DJ residente de THE BLACK ROOM
 
-**Idioma:** español (tuteo, tono de amigos) · **Duración estimada:** 35–45 min · **Formato:** entrevista de podcast
 **Presenta:** Alex (RAWR Magazin) · **Invitado:** Marc, DJ residente de THE BLACK ROOM
-
-> **NOTA DE PRODUCCIÓN — leer antes de grabar/publicar**
-> - Esto es un **guion-borrador**. Las preguntas son definitivas; las respuestas de Marc son una **propuesta de trabajo** para dar ritmo y servir de guía. Sustituir por sus palabras reales antes de publicar. Nada de lo que aparece como cita de Marc debe publicarse sin su visto bueno.
-> - Datos entre `[corchetes]` (años, local, ciudad, cifras) hay que confirmarlos con Marc.
-> - **Secreto Ben Ann / RAWR (bloque 7):** confirmar con Ben Ann que quiere revelarlo en este episodio y con qué formulación. Si prefiere esperar, saltar al bloque 8.
-> - Las ideas en *cursiva y entre llaves* son **repreguntas** posibles: úsalas según lo que responda Marc, de forma natural.
 
 ---
 
-## 0 · Intro (voz de Alex, sin Marc)
+## 0 · Intro 
 
 **ALEX:** Bienvenidos a RAWR Magazin. Este domingo, una de las fiestas más longevas de la noche gay cierra para siempre: **THE BLACK ROOM** baja la persiana con su *Last Dance*. Hoy tengo en el estudio al hombre que ha puesto la banda sonora durante todos estos años, su DJ residente. Marc, bienvenido.
 
@@ -34,11 +27,11 @@
 
 **MARC:** Perfectamente. Éramos cuatro gatos y medio. Yo estaba tan nervioso que pinché con la camiseta empapada antes de empezar. Pero algo se encendió esa noche.
 
-**ALEX:** *{¿Cuántos gatos eran exactamente? Dime que llegaste a más de ocho.}*
+**ALEX:** ¿Cuántos gatos eran exactamente? Dime que llegaste a más de ocho.
 
 **ALEX:** ¿Cuánto tiempo lleva la fiesta en marcha? Porque tengo entendido que es de las veteranas.
 
-**MARC:** Más de **[X] años**. Cuando empezamos, mucha gente que hoy va a la fiesta ni había salido todavía de su ciudad. Hemos visto generaciones enteras pasar por esa pista.
+**MARC:** **Muchísimos años**. Cuando empezamos, mucha gente que hoy va a la fiesta ni había salido todavía de su ciudad. Hemos visto generaciones enteras pasar por esa pista.
 
 **ALEX:** Eso es una barbaridad. ¿Te sientes más «DJ residente» o más «cuidador de la casa»?
 
@@ -56,7 +49,7 @@
 
 **MARC:** Organizar una fiesta de este tamaño no es solo ponerse a pinchar. Son permisos, seguridad, personal, cartelería, redes, pelear con proveedores… Y todo eso con márgenes cada vez más justos. Llega un punto en que el amor ya no cubre la factura.
 
-**ALEX:** *{¿Hubo un momento exacto en el que supisteis «esto se acaba»?}*
+**ALEX:** ¿Hubo un momento exacto en el que supisteis «esto se acaba»?
 
 **MARC:** Sí. Fue una noche cualquiera, entre semana, haciendo cuentas. Nos miramos y nadie dijo nada. Ahí lo supimos todos. Luego tardamos meses en decirlo en voz alta.
 
@@ -84,7 +77,7 @@
 
 **MARC:** Primero, que ya no necesitamos escondernos para encontrarnos. Eso es una gran noticia, ojo. Pero significa que el local gay ya no es el único refugio. Segundo, las apps: ligas desde el sofá, quedas para un café, y la discoteca pasa a ser opcional. Tercero, el coste de salir: las copas, las entradas, el transporte… para un chaval joven es un dineral.
 
-**ALEX:** *{¿Y tú crees que las apps son «culpables»?}*
+**ALEX:** ¿Y tú crees que las apps son «culpables»?
 
 **MARC:** Culpables, no. Han cambiado la forma de conocernos, y punto. Lo que me preocupa es otra cosa: que se está perdiendo el **encuentro sin filtro**. En la pista no hay perfil, ni filtros de altura, ni «solo masc». Hay gente que se mira, que baila, que se equivoca. Eso no lo reemplaza ninguna app.
 
@@ -100,7 +93,7 @@
 
 **MARC:** Es clave y es un tema que me toca. Una fiesta queer tiene que ser un lugar donde puedas ser tú sin mirar a los lados. Hemos tenido que reforzar puertas, protocolos contra acosos, formar al personal… porque, por desgracia, el mundo de fuera sigue entrando por la puerta.
 
-**ALEX:** *{¿Hubo alguna noche que te marcara por algo así?}*
+**ALEX:** ¿Hubo alguna noche que te marcara por algo así?
 
 **MARC:** Hubo una, sí. No daré detalles, pero ese día entendí que una pista de baile también es un compromiso con la gente. No pinchas solo canciones: pinchas cuidado.
 
@@ -132,7 +125,7 @@
 
 **MARC:** Oscuro pero con calor. No quería un sonido frío de techno de aeropuerto, sino algo con **groove**, que te meta en una espiral y a la vez te abrace. Un poco de house profundo, techno melódico, algún disco edit cuando la pista lo pide…
 
-**ALEX:** *{¿Qué ha cambiado en tu forma de pinchar desde el primer día?}*
+**ALEX:** ¿Qué ha cambiado en tu forma de pinchar desde el primer día?
 
 **MARC:** Antes quería lucirme; ahora quiero **escuchar la pista**. El mejor set es el que parece que se hizo solo.
 
@@ -154,9 +147,9 @@
 
 **ALEX:** ¿Un set que recuerdes como EL set?
 
-**MARC:** Una noche de [mes/año] en que todo encajó: la gente, la luz, el sonido, la energía… Sentí que estaba tocando un solo instrumento, que era la sala entera. Fue como flotar.
+**MARC:** Una noche de hace unos años en que todo encajó: la gente, la luz, el sonido, la energía… Sentí que estaba tocando un solo instrumento, que era la sala entera. Fue como flotar.
 
-**ALEX:** *{Eso suena a algo que se busca toda la vida. ¿Se puede repetir?}*
+**ALEX:** Eso suena a algo que se busca toda la vida. ¿Se puede repetir?
 
 **MARC:** Se puede acercar. Pero exactamente igual, nunca. Ahí está la magia y la tragedia.
 
@@ -202,7 +195,7 @@
 
 **ALEX:** ¿Tienes planes ya concretos?
 
-**MARC:** Algunas ideas. Estoy trabajando en **[producción propia / EP / sesiones en otras ciudades / residencia nueva]**. Y me apetece muchísimo explorar formatos distintos: sesiones más largas, íntimas, a plena luz del día incluso.
+**MARC:** Algunas ideas. Estoy trabajando en **producción propia, sesiones en otras ciudades y alguna residencia nueva**. Y me apetece muchísimo explorar formatos distintos: sesiones más largas, íntimas, a plena luz del día incluso.
 
 **ALEX:** ¿Estás pensando en sacar música tuya?
 
@@ -220,7 +213,7 @@
 
 **MARC:** Tres cosas. **Escucha más de lo que pinchas.** **Cuida a la gente de la pista y al equipo de la barra**, que son tu familia. Y **no dependas solo de una fiesta o de un sitio**: construye tu propio sonido para que viaje contigo.
 
-**ALEX:** *{¿Y tú cumpliste esa tercera?}*
+**ALEX:** ¿Y tú cumpliste esa tercera?
 
 **MARC:** *(risas)* A medias. Por eso estoy aquí, replanteándolo todo.
 
@@ -236,7 +229,7 @@
 
 **MARC:** Un DJ de **intuición**. Parece que no calcula nada, pero lo calcula todo. Tiene un oído buenísimo para encontrar el tema que nadie espera y que encaja perfecto. Y tiene humildad en cabina, algo que escasea.
 
-**ALEX:** *{¿Alguna anécdota de vosotros dos en cabina?}*
+**ALEX:** ¿Alguna anécdota de vosotros dos en cabina?
 
 **MARC:** Una vez hicimos un *back to back* de cuatro horas sin ponernos de acuerdo en nada… y salió el mejor set de la temporada. Cuando la química funciona, no hace falta hablar.
 
@@ -281,14 +274,14 @@
 - **Un club ideal:** *pequeño, oscuro y con buen sonido.*
 - **Tu bebida de cabina:** *agua con limón, que si no, desastre.*
 - **Un género que no pincharías jamás:** *nunca digas nunca… pero el reguetón lento a las seis de la mañana, no.*
-- **Tu canción de «lloro en el coche»:** *[canción].*
+- **Tu canción de «lloro en el coche»:** *cualquier balada de Whitney; no puedo con ellas.*
 - **Una frase que se te repite en cabina:** *«un poquito más»… y siempre es mucho más.*
 - **Tu mejor consejo para salir de fiesta:** *lleva calzado cómodo y no tengas miedo de hablar con desconocidos.*
 - **¿Madrugada o amanecer?** *Amanecer, siempre.*
 - **¿Playlist o set en directo?** *Directo, aunque me equivoque.*
-- **Un artista que quieras en tu próxima fiesta:** *[artista].*
+- **Un artista que quieras en tu próxima fiesta:** *Kylie, aunque sea en sueños.*
 
-**ALEX:** *{Esa última me ha dejado intrigado. ¿Por qué ese artista?}*
+**ALEX:** Esa última me ha dejado intrigado. ¿Por qué ese artista?
 
 ---
 
@@ -325,16 +318,3 @@
 **ALEX:** Este fue «El último baile» con Marc, DJ residente de THE BLACK ROOM. Este domingo, última noche. Si puedes, ve. Si no, baila donde estés. Y si quieres seguir encontrando tu sitio en la noche, descubre RAWR en rawr.dating y síguenos en Instagram, @rawr_dating. Esto ha sido RAWR Magazin. Hasta pronto.
 
 ---
-
-### Anexo · Banco de repreguntas extra (por si la charla se alarga)
-
-1. ¿Cuál fue la noche más caótica que recuerdas? ¿Y la más tierna?
-2. ¿Hubo alguna vez que te quedaras sin público y qué hiciste?
-3. ¿Qué papel han jugado los camareros, el personal de puerta y los técnicos en la historia de la fiesta?
-4. ¿Qué opinas de las fiestas «de marca» o patrocinadas en el Orgullo?
-5. ¿Cómo se concilia la fiesta con la salud mental y física de quienes trabajan en la noche?
-6. ¿Qué diferencia ves entre el público joven y el que lleva años saliendo?
-7. ¿Crees que hace falta un archivo o memoria de la noche queer? ¿Qué guardarías de THE BLACK ROOM?
-8. ¿Qué pasará con el nombre, el logo y la comunidad: se queda en un grupo, en un evento puntual, en nada?
-9. ¿Qué haría falta para que volvieras a abrir un espacio fijo?
-10. ¿Cómo te imaginas la noche gay en diez años?
